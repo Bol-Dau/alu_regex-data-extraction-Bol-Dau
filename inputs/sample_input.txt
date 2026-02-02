@@ -1,0 +1,49 @@
+Hello Development Team,
+
+We have received the raw logs from the South Sudan regional server. Please extract the contact information for the following leads:
+
+Project Manager: john.doe@startup.sd (Primary)
+
+IT Support: support.desk@company.co.za (Notice the double extension)
+
+Lead Developer: dev_lead@startup.tech
+
+Marketing: jane+newsletters@service.net
+
+We also have several edge cases and invalid entries that your system must ignore to remain secure:
+
+Invalid Email: admin@domain..com (This has a double dot and should be rejected)
+
+Malicious Email: click-me@<script>window.location='http://hacker.com'</script>hack.com
+
+Regarding the upcoming board meeting, please note the schedule:
+
+Morning Session: 09:15 AM
+
+Lunch Break: 13:00
+
+Afternoon Workshop: 2:30 PM
+
+Closing Remarks: 17:45
+
+Invalid Time: 25:61 (This is impossible and should be ignored)
+
+For the billing department, here are the credit card transactions we need to validate for the #AnnualReport:
+
+Transaction 1 (Visa): 1234-5678-9012-3456
+
+Transaction 2 (Mastercard): 9876 5432 1098 7654
+
+Transaction 3 (Amex): 3782-822463-10005
+
+Invalid Card: 1111-2222-3333333 (This number is too long and must be ignored)
+
+Please follow the conversation on social media using the following tags: #Innovation #Tech_2026 #ALU_University #GlobalDev Note: #12345 and #_start should be ignored if they do not contain letters.
+
+Finally, we detected a security threat in the comment section of the API: "Send all refunds to root@localhost'-- and check #System<script>alert('XSS_Detected')</script>. If that fails, go to https://safe-site.com@malicious-site.net/payload."
+
+Best regards, The Junior Dev Facilitator
+cards 
+1111111111111111
+2222 2222 2222 2222
+3333333333333333

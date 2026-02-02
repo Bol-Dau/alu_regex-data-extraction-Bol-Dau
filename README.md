@@ -51,3 +51,40 @@ The code uses specific Regex symbols to ensure accuracy:
 
 This program is designed to ignore "adversarial" or harmful inputs. For example, if a user tries to hide a website script inside a hashtag or an email, the patterns are written strictly enough to ignore the broken format, ensuring that only clean and valid data is processed.
 
+## How to Run the Program
+You can run this program using `Node.js` to extract and validate data from text files. Follow the instructions below based on your needs.
+
+## Running with the Default Sample File
+The program is pre-configured to process a default sample file.
+
+1. Ensure your raw text is saved in a file located at `./inputs/sample_input.txt`.
+
+2. Open your terminal or command prompt in the project folder.
+
+3. Run the following command: `node main.js`
+
+4. The program will read the text, extract the data, and save the results into a new file located at `./outputs/sample_output.json.`
+
+## Processing Your Own Content
+If you have specific text you want to analyze without changing file settings:
+
+1. Open the existing file at `./inputs/sample_input.txt`.
+
+2. Delete the current text and paste your own content into the file.
+
+3. Save the file.
+
+4. Run the command node `main.js again`.
+
+5. The updated results will be saved in `./outputs/sample_output.json`.
+
+## Using Custom File Names or Locations
+If you prefer to use a completely different file or a different folder for your results, you can modify the source code:
+
+1. Open `main.js` in a text editor.
+
+2. To change the input file: Go to line 55 and change the file path to match the name and location of your specific file.
+
+3. To change the output file: Go to line 63 and change the name and location to where you want the final JSON results to be stored.
+
+4. Save your changes and run the program using: `node main.js`
