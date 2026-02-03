@@ -1,0 +1,31 @@
+{
+  "email": [
+    "j***@startup.sd",
+    "s***@company.co.za",
+    "d***@startup.tech",
+    "j***@service.net",
+    "s***@malicious-site.net"
+  ],
+  "time": [
+    "09:15 AM",
+    "13:00",
+    "2:30 PM",
+    "17:45"
+  ],
+  "creditCards": [
+    "XXXX-XXXX-XXXX-3456",
+    "XXXX-XXXX-XXXX-7654",
+    "XXXX-XXXX-XXXX-0005",
+    "XXXX-XXXX-XXXX-1111",
+    "XXXX-XXXX-XXXX-2222",
+    "XXXX-XXXX-XXXX-3333"
+  ],
+  "hastaghs": [
+    "#AnnualReport",
+    "#Innovation",
+    "#Tech_2026",
+    "#ALU_University",
+    "#GlobalDev",
+    "#System"
+  ]
+}
